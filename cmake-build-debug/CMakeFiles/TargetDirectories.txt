@@ -1,0 +1,3 @@
+F:/student/it2/majkl/piskvorky/cmake-build-debug/CMakeFiles/piskvorky.dir
+F:/student/it2/majkl/piskvorky/cmake-build-debug/CMakeFiles/edit_cache.dir
+F:/student/it2/majkl/piskvorky/cmake-build-debug/CMakeFiles/rebuild_cache.dir
