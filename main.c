@@ -80,7 +80,7 @@ void printBoard(Player board[MAX][MAX], int rows, int cols) {
     }
 }
 
-// Kontrola jednoho směru (víc if styl)
+// Kontrola jednoho směru
 int checkDirection(Player board[MAX][MAX], int rows, int cols,
                    int r, int c, int dr, int dc, Player p) {
 
@@ -107,7 +107,7 @@ int checkDirection(Player board[MAX][MAX], int rows, int cols,
     return count;
 }
 
-// Kontrola výhry (víc rozepsaná)
+// Kontrola výhry
 int checkWin(Player board[MAX][MAX], int rows, int cols,
              int r, int c, Player p, int winLen) {
 
